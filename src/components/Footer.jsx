@@ -93,7 +93,7 @@ export default function Footer({ style, className, lists, title }) {
               ∘ Powered By{" "}
               <Link
                 className="underline"
-                href={"https://www.ywdesign.co"}
+                href={`https://ywdesign.co/${locale === "en" ? "en" : "nl"}`}
                 rel="noopener noreferrer"
                 title="Visit our web designer & developer."
               >
